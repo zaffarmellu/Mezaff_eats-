@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111535977258",
+    "project_id": "mezaff-eats",
+    "storage_bucket": "mezaff-eats.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111535977258:android:002bd97b030683e60a6453",
+        "android_client_info": {
+          "package_name": "com.example.mezaff_eats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_a4uLcb234V5txLFJdYXhpsMmPudLSvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
